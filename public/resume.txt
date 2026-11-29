@@ -1,0 +1,27 @@
+DEVELOPER PORTFOLIO — DP
+GitHub: https://github.com/Dipanshu6281
+
+PROFILE
+Full-stack development learner focused on practical responsive web applications and backend integration.
+
+EDUCATION & TRAINING
+Bachelor of Computer Applications
+Full-stack development training
+
+TECHNICAL SKILLS
+Java, HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB
+
+SELECTED PORTFOLIO PROJECTS (AI-assisted demos)
+TaskFlow Pro: React / Express / MongoDB task management
+https://github.com/Dipanshu6281/taskflow-pro
+PulseChat: invite-only real-time messaging using Socket.IO
+https://github.com/Dipanshu6281/pulsechat
+MediCare Pro: fictional hospital workflows and role-based access
+https://github.com/Dipanshu6281/medicare-pro
+ResumeCraft AI: resume editor with optional AI rewriting
+https://github.com/Dipanshu6281/-resumecraft-ai
+StockFlow Pro: fictional inventory and POS billing
+https://github.com/Dipanshu6281/-stockflow-pro
+
+This is a starter resume, not a verified employment record.
+Add and verify your own qualifications before submitting.
